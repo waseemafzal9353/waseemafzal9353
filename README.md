@@ -14,16 +14,53 @@ I'm a passionate Senior MERN Stack developer with a proven track record of helpi
 ## 💻 Technical Expertise
 
 ### Frontend
-- **React.js** & **Next.js** - Building dynamic, server-side rendered applications
-- **Redux** & **Context API** - State management for complex applications
-- **TypeScript** - Type-safe code for better maintainability
-- **Material-UI**, **Tailwind CSS** - Beautiful, responsive user interfaces
+- **React.js** & **Next.js** – Building modern, high-performance web applications
+- **Redux**, **Redux Toolkit**, **Context API** – Scalable state management
+- **TypeScript** – Writing maintainable and type-safe code
+- **Material-UI**, **Tailwind CSS**, **shadcn/ui** – Modern, responsive UI systems
+- **TanStack Query (React Query)** – Efficient server state management and caching
+- **React Hook Form**, **Formik** – Scalable form handling and validation
+- **Zod**, **Yup** – Schema validation for forms and APIs
+- **SSR / SSG / ISR (Next.js Rendering Strategies)** – Optimized rendering for performance and SEO
+- **Dynamic Routing** – Scalable routing architecture in modern web apps
+- **GraphQL** & **RESTful API Integration** – Flexible and efficient data fetching
+- **Secure Third-Party API Integration** – Reliable integrations with external services
+- **Authentication Systems** – JWT, OAuth, and secure session handling
+- **Responsive Design** – Mobile-first and cross-browser compatibility
+- **Performance Optimization** – Code splitting, lazy loading, memoization
+- **Component-Driven Development** – Reusable and scalable UI architecture
+- **Reusable Component Libraries** – Building scalable UI systems
+- **Design Systems** – Consistent UI/UX across applications
+- **Micro-frontend Architecture** – Modular frontend applications at scale
+- **Frontend Architecture Planning** – Structuring large-scale applications for maintainability
+- **Accessibility (a11y)** – Building inclusive and user-friendly interfaces
+- **SEO Optimization** – Search-friendly web applications
 
 ### Backend
-- **Node.js** & **Express.js** - Robust RESTful APIs and server-side logic
-- **MongoDB** - Database design, aggregation pipelines, and optimization
-- **PostgreSQL** - Relational database management
-- **JWT**, **OAuth** - Secure authentication and authorization
+- **Node.js** & **Express.js** – Building scalable server-side applications and RESTful APIs
+- **MongoDB** – Schema design, aggregation pipelines, indexing, and performance optimization
+- **PostgreSQL**, **MySQL** – Relational database architecture and query optimization
+- **Prisma**, **Sequelize**, **TypeORM** – Modern ORM tools for scalable database management
+- **Microservices Architecture** – Designing modular and scalable backend systems
+- **Distributed Systems** – Architecting systems that scale across services and infrastructure
+- **System Design** – Designing high-performance, maintainable backend solutions
+- **RESTful APIs** & **GraphQL APIs** – Flexible and efficient API architectures
+- **WebSockets / Socket.IO** – Real-time communication systems
+- **Event-Driven Architecture** – Decoupled systems using events and asynchronous workflows
+- **Message Queues** – RabbitMQ, Kafka for reliable background processing
+- **API Gateway Architecture** – Centralized routing, authentication, and service orchestration
+- **Service-to-Service Communication** – Secure communication between microservices
+- **JWT**, **OAuth** – Secure authentication and authorization systems
+- **Secure Third-Party API Integrations** – Reliable integrations with external platforms and services
+- **Secure Payment Integrations** – Payment gateway integrations such as Stripe and PayPal
+- **Webhooks Integration** – Handling event-based external service callbacks
+- **Multi-tenant Architecture** – Supporting multiple clients in a single application architecture
+- **Database Indexing & Query Optimization** – Improving database performance at scale
+- **Rate Limiting & Throttling** – Protecting APIs from abuse and high traffic
+- **Data Validation & Sanitization** – Ensuring secure and reliable input handling
+- **Caching Strategies** – Improving performance with Redis and optimized queries
+- **Background Jobs & Queues** – Handling asynchronous tasks and scalable workloads
+- **Error Handling & Logging** – Building resilient and observable backend systems
 
 ### DevOps & Tools
 - **Git** & **GitHub** - Version control and collaboration
